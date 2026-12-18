@@ -1,11 +1,10 @@
 Fuentes incluidas (woff2, subconjunto latino) y sus autores:
-- Chakra Petch: Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
-- IBM Plex Sans: Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+- Rakkas: Copyright 2017 The Rakkas Project Authors (https://github.com/zeynepakay/Rakkas)
+- Atkinson Hyperlegible Next: Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next)
 - JetBrains Mono: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
 
 Las tres se distribuyen con la SIL Open Font License 1.1, cuyo texto sigue.
 
-Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

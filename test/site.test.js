@@ -32,7 +32,7 @@ test('la demo estática lleva la CSP en un meta con hashes, las fuentes y ningú
   const connect = csp.match(/connect-src ([^;]+)/)[1].trim().split(/\s+/).sort();
   assert.deepEqual(connect, ['https://api.deps.dev', 'https://api.first.org', 'https://api.github.com', 'https://api.osv.dev', 'https://api.securityscorecards.dev', 'https://files.pythonhosted.org', 'https://pypi.org', 'https://raw.githubusercontent.com', 'https://registry.npmjs.org']);
   assert.match(csp, /worker-src 'self'/);
-  for (const f of ['chakra-petch-700.woff2', 'ibm-plex-sans.woff2', 'jetbrains-mono.woff2', 'OFL.txt']) assert.ok(fs.existsSync(path.join(out, 'fonts', f)), f);
+  for (const f of ['rakkas.woff2', 'atkinson.woff2', 'jetbrains-mono.woff2', 'OFL.txt']) assert.ok(fs.existsSync(path.join(out, 'fonts', f)), f);
   execFileSync(process.execPath, [BUILD, out]); // se puede regenerar encima
 });
 
