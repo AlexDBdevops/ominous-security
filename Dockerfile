@@ -11,7 +11,8 @@ LABEL org.opencontainers.image.title="Ominous Security" \
       org.opencontainers.image.description="Analiza repositorios de GitHub antes de clonarlos" \
       org.opencontainers.image.source="https://github.com/AlexDBdevops/ominous-security" \
       org.opencontainers.image.licenses="MIT"
-RUN apk add --no-cache git tini \
+RUN apk upgrade --no-cache \
+ && apk add --no-cache git tini \
  && addgroup -S ominous && adduser -S -G ominous -h /home/ominous ominous \
  && mkdir -p /data && chown ominous:ominous /data
 
