@@ -110,7 +110,7 @@ jobs:
         run: node bin/ominous-scan.js . --exclude "$EXCLUDE" --fail-on red --sarif ominous.sarif --json ominous-report.json
       - name: Subir hallazgos a Code scanning
         if: always() && github.event.repository.visibility == 'public'
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           sarif_file: ominous.sarif
           category: ominous-security
